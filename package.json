@@ -1,0 +1,13 @@
+{
+  "name": "gym-management-system",
+  "version": "1.0.0",
+  "description": "Local Gym Management System",
+  "main": "app.js",
+  "scripts": { "start": "node app.js" },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "mysql2": "^3.6.0"
+  }
+}

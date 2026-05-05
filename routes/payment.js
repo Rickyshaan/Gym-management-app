@@ -1,0 +1,1 @@
+// payment.js route content

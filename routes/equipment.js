@@ -1,0 +1,1 @@
+// equipment.js route content

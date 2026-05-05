@@ -1,0 +1,1 @@
+// trainer.js route content
